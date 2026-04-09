@@ -1,0 +1,11 @@
+{
+  "monthly_deliveries": 500000,
+  "current_delay_rate": 0.2539,
+  "new_delay_rate": 0.1055,
+  "delays_prevented_monthly": 74173,
+  "monthly_savings_inr": 6304705,
+  "monthly_savings_lakh": 63.05,
+  "annual_savings_lakh": 756.56,
+  "annual_savings_crore": 7.566,
+  "cost_per_delay_inr": 85
+}
