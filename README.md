@@ -8,6 +8,8 @@
 ![Dataset](https://img.shields.io/badge/Dataset-43K_Orders-orange?style=flat-square)
 ![ROI](https://img.shields.io/badge/ROI-₹63L%2Fmonth-brightgreen?style=flat-square)
 
+## 🌐 [Live Demo → Click Here to Open the App](https://last-mile-delivery-mcnmzda3vashanskxkdjje.streamlit.app/)
+
 ---
 
 ## 📌 Project Overview
